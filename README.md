@@ -1,4 +1,4 @@
-# Local reasoning with DeepSeek R1
+# Local AI reasoning with DeepSeek R1
 
 A compact Ollama client runs the distilled 1.5B DeepSeek model on a local machine.
 
